@@ -1,1 +1,0 @@
-import{d as e}from"./index-CS__XiSK.js";var t=e(),n={title:`Untitled`,createdAt:`2026-11-11T07:59:36.305Z`},r=[()=>(0,t.jsx)(`div`,{style:{width:`100%`,height:`100%`,background:`#ffffff`}})];export{r as default,n as meta};
