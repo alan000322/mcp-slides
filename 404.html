@@ -2,8 +2,8 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" href="/mcp-slides/assets/favicon-CiLACtJO.ico" sizes="32x32" />
-    <link rel="icon" href="/mcp-slides/assets/favicon-29jEF2vw.svg" type="image/svg+xml" />
+    <link rel="icon" href="/mcp-slides/cna-mcp-formal/assets/favicon-CiLACtJO.ico" sizes="32x32" />
+    <link rel="icon" href="/mcp-slides/cna-mcp-formal/assets/favicon-29jEF2vw.svg" type="image/svg+xml" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>open-slide</title>
     <style>html{background-color:oklch(99% 0 0)}html.dark{background-color:oklch(14.5% 0 0)}</style>
@@ -20,8 +20,19 @@
       document.documentElement.classList.toggle('dark', dark);
       document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
     </script>
-    <script type="module" crossorigin src="/mcp-slides/assets/index-BjJGIwiU.js"></script>
-    <link rel="stylesheet" crossorigin href="/mcp-slides/assets/index-B6XBogy2.css">
+    <script>
+      (function () {
+        var p = location.pathname, formal = '/mcp-slides/cna-mcp-formal';
+        if (p === formal || p.indexOf(formal + '/') === 0) return;
+        if (p.indexOf('/mcp-slides/s/') === 0) {
+          location.replace(formal + p.slice('/mcp-slides'.length) + location.search + location.hash);
+          return;
+        }
+        location.replace('/mcp-slides/');
+      })();
+    </script>
+    <script type="module" crossorigin src="/mcp-slides/cna-mcp-formal/assets/index-8wuKHG5f.js"></script>
+    <link rel="stylesheet" crossorigin href="/mcp-slides/cna-mcp-formal/assets/index-CDqJEHhj.css">
   </head>
   <body>
     <div id="root"></div>
